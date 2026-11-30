@@ -161,10 +161,10 @@
 
         game_2 {
             bindings = <
-&trans    &trans   &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans
-&trans    &kp TAB  &kp U   &kp P   &trans                  &trans  &trans  &trans  &trans  &trans
-&kp LALT  &trans   &kp K   &trans  &trans                  &trans  &trans  &trans  &trans  &trans
-&trans    &trans   &trans  &trans  &trans  &trans  &trans  &trans                          &trans
+&trans        &trans   &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans
+&kp LEFT_ALT  &kp TAB  &kp U   &kp P   &trans                  &trans  &trans  &trans  &trans  &trans
+&trans        &trans   &kp K   &trans  &trans                  &trans  &trans  &trans  &trans  &trans
+&trans        &trans   &trans  &trans  &trans  &trans  &trans  &trans                          &trans
             >;
         };
     };
