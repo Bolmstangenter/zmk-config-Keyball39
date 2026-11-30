@@ -2,6 +2,8 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: tangbonze
+      url-base: https://github.com/tangbonze
     - name: whoop-t #new entry
       url-base: https://github.com/whoop-t #new entry
   projects:
