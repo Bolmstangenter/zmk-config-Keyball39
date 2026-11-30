@@ -53,12 +53,6 @@
     combos {
         compatible = "zmk,combos";
 
-        play {
-            bindings = <&kp C_PLAY>;
-            key-positions = <0 4>;
-            layers = <0>;
-        };
-
         back {
             bindings = <&mkp MB4>;
             key-positions = <16 17>;
@@ -74,12 +68,6 @@
         enter {
             bindings = <&kp ENTER>;
             key-positions = <16 17>;
-            layers = <0>;
-        };
-
-        game_layer {
-            bindings = <&to 0>;
-            key-positions = <20 29>;
             layers = <0>;
         };
 
@@ -144,27 +132,27 @@
         mouse {
             bindings = <
 &none       &kp F1  &kp F2      &kp F3  &kp F10                &none  &none         &none     &none           &none
-&none       &kp F4  &kp F5      &kp F6  &kp F11                &none  &mkp MB1      &mkp MB3  &mkp MB2        &none
-&none       &kp F7  &kp F8      &kp F9  &kp F12                &none  &msc SCRL_UP  &none     &msc SCRL_DOWN  &none
+&none       &kp F4  &kp F5      &kp F6  &kp F11                &none  &mkp MB1      &mkp MB3  &mkp MB2        &mo 5
+&none       &kp F7  &kp F8      &kp F9  &kp F12                &none  &msc SCRL_UP  &none     &msc SCRL_DOWN  &mo 6
 &bt BT_PRV  &none   &bt BT_NXT  &none   &none    &none  &none  &none                                          &none
             >;
         };
 
         gaming {
             bindings = <
-&kp ESC     &kp N1      &kp N2      &kp N3  &kp N4                    &trans  &trans  &trans  &trans  &to 0
-&kp LCTRL   &kp Q       &kp W       &kp E   &kp R                     &trans  &trans  &trans  &trans  &trans
-&kp LSHFT   &kp A       &kp S       &kp D   &kp F                     &trans  &trans  &trans  &trans  &trans
-&kp C_PREV  &kp C_PLAY  &kp C_NEXT  &kp B   &kp SPACE  &mo 6  &trans  &trans                          &trans
+&kp ESC     &kp N1      &kp N2      &kp N3        &kp N4                    &trans  &trans  &trans  &trans  &to 0
+&kp LCTRL   &kp Q       &kp W       &kp E         &kp R                     &trans  &trans  &trans  &trans  &trans
+&kp LSHFT   &kp A       &kp S       &kp D         &kp F                     &trans  &trans  &trans  &trans  &trans
+&kp C_PREV  &kp C_PLAY  &kp C_NEXT  &kp LEFT_ALT  &kp SPACE  &mo 6  &trans  &trans                          &trans
             >;
         };
 
         game_2 {
             bindings = <
-&trans        &kp F1     &kp F2     &kp F3     &kp F4                  &trans  &trans  &trans  &trans  &trans
-&kp LEFT_ALT  &kp TAB    &kp U      &kp P      &kp K                   &trans  &trans  &trans  &trans  &trans
-&kp LS(Z)     &kp LS(X)  &kp LS(C)  &kp LS(V)  &kp N                   &trans  &trans  &trans  &trans  &trans
-&trans        &trans     &trans     &trans     &trans  &trans  &trans  &trans                          &trans
+&trans     &kp F1     &kp F2     &kp F3     &kp F4                  &trans  &trans  &trans  &trans  &trans
+&kp B      &kp TAB    &kp U      &kp P      &kp K                   &trans  &trans  &trans  &trans  &trans
+&kp LS(Z)  &kp LS(X)  &kp LS(C)  &kp LS(V)  &kp N                   &trans  &trans  &trans  &trans  &trans
+&trans     &trans     &trans     &trans     &trans  &trans  &trans  &trans                          &trans
             >;
         };
     };
