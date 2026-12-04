@@ -706,10 +706,6 @@ rect.held, rect.combo.held {
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key trans"/>
 <use href="#mdi:transfer" xlink:href="#mdi:transfer" x="-9" y="-13" height="18" width="18.0" class="key trans tap glyph mdi:transfer"/>
 </g>
-<g class="combo combopos-0">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 688)" class="layer-2">
@@ -918,10 +914,6 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="154" y="75" width="28" height="26" class="combo"/>
 <text x="168" y="88" class="combo tap">PLAY</text>
 </g>
-<g class="combo combopos-1">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 1031)" class="layer-3">
@@ -1122,10 +1114,6 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key trans"/>
 <use href="#mdi:transfer" xlink:href="#mdi:transfer" x="-9" y="-13" height="18" width="18.0" class="key trans tap glyph mdi:transfer"/>
-</g>
-<g class="combo combopos-0">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
 </g>
 </g>
 </g>
@@ -1332,10 +1320,6 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key trans"/>
 <use href="#mdi:transfer" xlink:href="#mdi:transfer" x="-9" y="-13" height="18" width="18.0" class="key trans tap glyph mdi:transfer"/>
-</g>
-<g class="combo combopos-0">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
 </g>
 </g>
 </g>
@@ -1583,10 +1567,6 @@ rect.held, rect.combo.held {
 <text x="168" y="144" class="combo tap">.</text>
 <text x="168" y="133" class="combo shifted">&gt;</text>
 </g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 2063)" class="layer-6">
@@ -1784,10 +1764,6 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key trans"/>
 <use href="#mdi:transfer" xlink:href="#mdi:transfer" x="-9" y="-13" height="18" width="18.0" class="key trans tap glyph mdi:transfer"/>
-</g>
-<g class="combo combopos-0">
-<rect rx="6" ry="6" x="154" y="131" width="28" height="26" class="combo"/>
-<text x="168" y="144" class="combo tap">Ctl+V</text>
 </g>
 </g>
 </g>
