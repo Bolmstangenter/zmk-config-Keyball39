@@ -135,10 +135,10 @@
 
         layer_2 {
             bindings = <
-&trans   &trans      &trans      &trans            &trans                  &trans  &trans             &trans    &trans     &trans
-&trans   &kp ESC     &kp C_PREV  &kp C_NEXT        &trans                  &trans  &kp LC(BACKSPACE)  &kp UP    &kp DOWN   &trans
-&kp TAB  &kp DELETE  &trans      &kp LANG_HANGEUL  &trans                  &trans  &kp BSPC           &kp LEFT  &kp RIGHT  &kp ENTER
-&trans   &trans      &trans      &trans            &trans  &trans  &trans  &trans                                          &trans
+&trans   &trans      &trans         &trans            &trans                  &trans  &trans             &trans    &trans     &trans
+&trans   &kp ESC     &kp C_PREV     &kp C_NEXT        &trans                  &trans  &kp LC(BACKSPACE)  &kp UP    &kp DOWN   &trans
+&kp TAB  &kp DELETE  &kp LS(LG(S))  &kp LANG_HANGEUL  &trans                  &trans  &kp BSPC           &kp LEFT  &kp RIGHT  &kp ENTER
+&trans   &trans      &trans         &trans            &trans  &trans  &trans  &trans                                          &trans
             >;
         };
 
