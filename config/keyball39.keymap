@@ -10,6 +10,7 @@
 #include <dt-bindings/zmk/mouse.h>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/pointing.h>
 
 &lt {
     tapping-term-ms = <200>;
@@ -122,6 +123,18 @@
             key-positions = <22 23>;
             layers = <0>;
         };
+
+        back_l7 {
+            bindings = <&mkp MB4>;
+            key-positions = <16 17>;
+            layers = <7>;
+        };
+
+        forward_l7 {
+            bindings = <&mkp MB5>;
+            key-positions = <17 18>;
+            layers = <7>;
+        };
     };
 
     keymap {
@@ -150,7 +163,7 @@
 &trans   &trans      &trans         &trans            &trans                  &trans  &trans             &trans    &trans     &trans
 &trans   &kp ESC     &kp C_PREV     &kp C_NEXT        &trans                  &trans  &kp LC(BACKSPACE)  &kp UP    &kp DOWN   &trans
 &kp TAB  &kp DELETE  &kp LS(LG(S))  &kp LANG_HANGEUL  &trans                  &trans  &kp BSPC           &kp LEFT  &kp RIGHT  &kp ENTER
-&trans   &trans      &trans         &trans            &trans  &trans  &trans  &trans                                          &trans
+&trans   &trans      &trans         &trans            &trans  &trans  &trans  &to 7                                           &trans
             >;
         };
 
@@ -187,6 +200,15 @@
 &trans  &kp F1  &kp F2  &kp F3  &trans                  &trans  &kp F7   &kp F8   &kp F9   &trans
 &trans  &kp F4  &kp F5  &kp F6  &trans                  &trans  &kp F10  &kp F11  &kp F12  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                             &trans
+            >;
+        };
+
+        layer_7 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                  &trans    &trans          &trans          &trans           &trans
+&trans  &trans  &trans  &trans  &trans                  &trans    &msc SCRL_UP    &mmv MOVE_UP    &msc SCRL_DOWN   &trans
+&trans  &trans  &trans  &trans  &trans                  &trans    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mkp MB2
+&trans  &trans  &trans  &trans  &to 0   &trans  &trans  &mkp MB1                                                   &trans
             >;
         };
     };
